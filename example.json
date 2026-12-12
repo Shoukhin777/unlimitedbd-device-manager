@@ -1,0 +1,19 @@
+{
+  "operations": [
+    {
+      "action": "observe",
+      "id": "sample-a",
+      "at": 100
+    },
+    {
+      "action": "edit",
+      "id": "sample-a",
+      "label": "Example device",
+      "vendor": "Example",
+      "role": "switch"
+    },
+    {
+      "action": "list"
+    }
+  ]
+}

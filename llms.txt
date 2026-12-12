@@ -1,0 +1,18 @@
+# UnlimitedBD Device Manager
+
+> Maintain a persistent local SQLite equipment inventory with operator-editable labels, vendor and role, and timestamped discovery reconciliation.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Local SQLite path selected by the operator and JSON operations for observations, edits and listing.
+
+Outputs: Persistent inventory of symbolic device IDs, first/last seen and operator labels.
+
+Limits: No network discovery, MAC collection, access changes or remote control. Observations come from authorized external collectors. Single local database; no distributed coordination.
